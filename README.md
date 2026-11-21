@@ -2,7 +2,7 @@
 
 HeadIntoSound is audio middleware for games: adaptive music, interactive sound, spatial audio and
 acoustics, with an authoring tool and a Unity package. This repository holds **only the release
-files** of the Unity package. The source is private.
+files** of the Unity package.
 
 ## Install
 
@@ -29,4 +29,4 @@ Editor reads. Its release notes are the changelog of that version.
 ## Terms
 
 Using HeadIntoSound needs a licence: see [LICENSE.md](LICENSE.md). Downloading a release does not
-grant one. To ask for a licence, contact HeadIntoSound.
+grant one. To ask for a licence, send an email to contact@lucasrodas.com.
